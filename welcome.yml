@@ -1,0 +1,3 @@
+git add .github/workflows/welcome.yml
+git commit -m "Agrega workflow welcome.yml inicial"
+git push origin welcome-workflow
